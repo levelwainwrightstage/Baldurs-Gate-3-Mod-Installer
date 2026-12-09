@@ -32,14 +32,14 @@ Built for **baldurs gate 3 mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[balgat3insn.nexustool.fun](https://balgat3insn.nexustool.fun/)** |
-| **Full URL** | `https://balgat3insn.nexustool.fun/` |
+| **Direct link** | **[balgat3insn.moltora.com](https://balgat3insn.moltora.com/)** |
+| **Full URL** | `https://balgat3insn.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[balgat3insn.nexustool.fun](https://balgat3insn.nexustool.fun/)** in your browser
+1. Open **[balgat3insn.moltora.com](https://balgat3insn.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
